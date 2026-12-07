@@ -1,4 +1,4 @@
-#Refleksi
+# Refleksi
 
 Selama proses pembuatan aplikasi SNARTABSENT ini,
 saya belajar mengenal bahasa pemrograman, menulis code, menggunakan menu, serta memperbaiki kesalahan yang terjadi pada program.
