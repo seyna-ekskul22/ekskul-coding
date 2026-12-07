@@ -4,7 +4,7 @@
 ' Nama    : Seyna Pasang
 ' Kelas   : XII-1
 ' Sekolah : SMAN 2 Makale
-' Tanggal : Kamis 15 Oktober 2026
+' Tanggal : Senin 07 Desember 2026
 '==========================================================
 
 Option Explicit
@@ -459,7 +459,7 @@ Sub TentangPembuat()
            "Kelas    		: XII-1" & vbCrLf & _
 		   "Tanggal Lahir	: 22 june 2009" & vbCrLf & _
            "Sekolah  		: SMAN 2 Tana Toraja" & vbCrLf & _
-           "Dibuat   		: Oktober 2026" & vbCrLf & _
+           "Dibuat   		: Desember 2026" & vbCrLf & _
            garisTipis & vbCrLf & _
            "Dibuat untuk tugas ekskul coding" & vbCrLf & _
            "dengan bimbingan Mr. Alex.", _
